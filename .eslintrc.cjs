@@ -1,0 +1,56 @@
+module.exports = {
+  root: true,
+  env: { browser: true, es2020: true },
+  extends: [
+    'eslint:recommended',
+    '@typescript-eslint/recommended',
+    'plugin:react-hooks/recommended'
+  ],
+  ignorePatterns: ['dist', '.eslintrc.cjs'],
+  parser: '@typescript-eslint/parser',
+  plugins: ['react-refresh'],
+  rules: {
+    'no-use-before-define': 'off',
+    '@typescript-eslint/no-use-before-define': 'error',
+    camelcase: 'error',
+    curly: 'error',
+    eqeqeq: 'error',
+    'func-names': 'error',
+    complexity: ['warn', 5],
+    'max-lines-per-function': [
+      'warn',
+      { max: 20, skipComments: true, skipBlankLines: true }
+    ],
+    'max-statements': ['warn', 15],
+    'max-params': ['warn', 5],
+    'no-console': 'warn',
+    'no-alert': 'error',
+    'no-else-return': 'error',
+    'no-empty-function': 'error',
+    'no-inline-comments': 'error',
+    'no-return-await': 'error',
+    'no-return-assign': 'error',
+    'no-unused-expressions': 'error',
+    'no-useless-return': 'error',
+    'no-var': 'error',
+    'prefer-const': 'error',
+    'no-trailing-spaces': 'error',
+    quotes: ['error', 'single'],
+    'max-len': [
+      'error',
+      {
+        code: 100,
+        ignoreUrls: true,
+        ignoreStrings: true,
+        ignoreComments: true
+      }
+    ],
+    'max-statements-per-line': ['error', { max: 2 }],
+    semi: ['error', 'never'],
+    'comma-dangle': ['error', 'never'],
+    'react-refresh/only-export-components': [
+      'warn',
+      { allowConstantExport: true }
+    ]
+  }
+}
